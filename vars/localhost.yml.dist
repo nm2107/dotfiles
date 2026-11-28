@@ -179,6 +179,7 @@ printer_drivers: [
 
 ### Other switches
 
+install_cpp_lsp: False
 install_daw: False
 install_docker: False
 install_nodejs: False

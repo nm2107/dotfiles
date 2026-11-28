@@ -1,0 +1,12 @@
+- name: Install cpp LSP
+  become: yes
+  dnf:
+    name: [
+      "clang",
+      "clang-devel",
+      "clang-tools-extra",
+    ]
+    state: present
+  when: install_cpp_lsp | default(False)
+  tags:
+    - install_cpp_lsp

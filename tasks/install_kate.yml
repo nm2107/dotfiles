@@ -9,20 +9,6 @@
   tags:
     - install_kate
 
-- name: Install Kate editor tools
-  become: yes
-  dnf:
-    name: [
-      # cpp LSP
-      "clang",
-      "clang-devel",
-      "clang-tools-extra",
-    ]
-    state: present
-  when: install_kate | default(False)
-  tags:
-    - install_kate
-
 - name: Make sure Kate is not installed
   become: yes
   dnf:
