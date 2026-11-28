@@ -28,6 +28,7 @@
         - install_git_standup
         - install_gnome_deps
         - install_graphical_apps
+        - install_kate
         - install_nodejs
         - install_php
         - install_podman
@@ -70,6 +71,7 @@
     - import_tasks: tasks/set_selinux_status.yml
 
     - import_tasks: tasks/configure_nvim.yml
+    - import_tasks: tasks/install_kate.yml
 
     - import_tasks: tasks/enable_hardware_acceleration.yml
     - import_tasks: tasks/install_printer_drivers.yml
