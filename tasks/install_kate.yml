@@ -1,0 +1,21 @@
+- name: Install Kate editor
+  become: yes
+  dnf:
+    name: [
+      "kate",
+    ]
+    state: present
+  when: install_kate | default(False)
+  tags:
+    - install_kate
+
+- name: Make sure Kate is not installed
+  become: yes
+  dnf:
+    name: [
+      "kate",
+    ]
+    state: absent
+  when: not install_kate | default(False)
+  tags:
+    - install_kate

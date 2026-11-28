@@ -23,11 +23,13 @@
         - install_cadcraft
         - install_chromecast_audio
         - install_cli_tools
+        - install_cpp_lsp
         - install_daw
         - install_docker
         - install_git_standup
         - install_gnome_deps
         - install_graphical_apps
+        - install_kate
         - install_nodejs
         - install_php
         - install_podman
@@ -60,6 +62,7 @@
     - import_tasks: tasks/install_git_standup.yml
     - import_tasks: tasks/install_fzf.yml
 
+    - import_tasks: tasks/install_cpp_lsp.yml
     - import_tasks: tasks/install_python_lsp.yml
     - import_tasks: tasks/install_nodejs.yml
     - import_tasks: tasks/install_php.yml
@@ -70,6 +73,7 @@
     - import_tasks: tasks/set_selinux_status.yml
 
     - import_tasks: tasks/configure_nvim.yml
+    - import_tasks: tasks/install_kate.yml
 
     - import_tasks: tasks/enable_hardware_acceleration.yml
     - import_tasks: tasks/install_printer_drivers.yml
